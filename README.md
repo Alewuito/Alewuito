@@ -10,10 +10,14 @@
 
 <p align="center">
   Software Engineering @ University of Málaga &nbsp;·&nbsp; <strong>AI &amp; Agents</strong> &nbsp;·&nbsp; <strong>Blockchain</strong> &nbsp;·&nbsp; <strong>Cybersecurity</strong><br />
-  <a href="https://suitoport.is-a.dev"><b>suitoport.is-a.dev</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sui-to/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:alesuitto@gmail.com">alesuitto@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://suitoport.is-a.dev/llms.txt">llms.txt</a>
+  <i>Gravity is my only bug.</i>
+</p>
+
+<p align="center">
+  <a href="https://suitoport.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-suitoport.is--a.dev-2d6e35?style=for-the-badge&labelColor=19191d" alt="Portfolio suitoport.is-a.dev" /></a>
+  <a href="https://www.linkedin.com/in/sui-to/"><img src="https://img.shields.io/badge/LinkedIn-19191d?style=for-the-badge&logo=linkedin&logoColor=4e9e57" alt="LinkedIn" /></a>
+  <a href="mailto:alesuitto@gmail.com"><img src="https://img.shields.io/badge/Email-19191d?style=for-the-badge&logo=gmail&logoColor=4e9e57" alt="Email" /></a>
+  <a href="https://suitoport.is-a.dev/llms.txt"><img src="https://img.shields.io/badge/AI-llms.txt-2d6e35?style=for-the-badge&labelColor=19191d" alt="llms.txt" /></a>
 </p>
 
 <br />
@@ -22,23 +26,26 @@
 
 <table width="100%">
   <tr>
-    <td width="160"><strong>Hackathons</strong></td>
+    <td width="150"><img src="https://img.shields.io/badge/HACKATHONS-2d6e35?style=flat-square" alt="Hackathons" /></td>
     <td>
-      <strong>Top 25 / 140</strong> <a href="https://github.com/proof-of-aid/team-08">Blockchain for Good</a> &nbsp;·&nbsp;
-      <strong>4th / 17</strong> <a href="https://github.com/arrozet/cursor-semaphore">Cursor Build Night</a> &nbsp;·&nbsp;
-      <strong>Google GSEC</strong> (<a href="https://github.com/Alewuito/gsec-soc-platform">GSEC Sentinel</a>)
+      <a href="https://github.com/proof-of-aid/team-08"><img src="https://img.shields.io/badge/Top_25_%2F_140-Proof_of_Aid-19191d?style=flat-square&labelColor=2d6e35" alt="Top 25/140 Proof of Aid" /></a>
+      <a href="https://github.com/arrozet/cursor-semaphore"><img src="https://img.shields.io/badge/4th_%2F_17-Cursor_Build_Night-19191d?style=flat-square&labelColor=2d6e35" alt="4th/17 Cursor Build Night" /></a>
+      <a href="https://github.com/Alewuito/gsec-soc-platform"><img src="https://img.shields.io/badge/Google_GSEC-GSEC_Sentinel-19191d?style=flat-square&labelColor=2d6e35" alt="Google GSEC Sentinel" /></a>
     </td>
   </tr>
   <tr>
-    <td><strong>Certifications</strong></td>
+    <td><img src="https://img.shields.io/badge/CERTIFICATIONS-2d6e35?style=flat-square" alt="Certifications" /></td>
     <td>
-      Prompt Engineering (AWS) &nbsp;·&nbsp; Google AI Professional (Coursera) &nbsp;·&nbsp; Blockchain Technology (UMA)
+      <img src="https://img.shields.io/badge/AWS-Prompt_Engineering-19191d?style=flat-square&labelColor=2d6e35" alt="AWS Prompt Engineering" />
+      <img src="https://img.shields.io/badge/Google-AI_Professional-19191d?style=flat-square&labelColor=2d6e35" alt="Google AI Professional" />
+      <img src="https://img.shields.io/badge/UMA-Blockchain_Technology-19191d?style=flat-square&labelColor=2d6e35" alt="UMA Blockchain Technology" />
     </td>
   </tr>
   <tr>
-    <td><strong>Availability</strong></td>
+    <td><img src="https://img.shields.io/badge/AVAILABILITY-2d6e35?style=flat-square" alt="Availability" /></td>
     <td>
-      Open for Summer 2027 internships &nbsp;·&nbsp; Málaga or relocating
+      <img src="https://img.shields.io/badge/Summer_2027-Open_for_Internships-19191d?style=flat-square&labelColor=2d6e35" alt="Summer 2027 Open for Internships" />
+      <img src="https://img.shields.io/badge/Location-Málaga_%2F_Relocating-19191d?style=flat-square&labelColor=2d6e35" alt="Málaga or Relocating" />
     </td>
   </tr>
 </table>
@@ -49,7 +56,7 @@
 
 <table width="100%">
   <tr>
-    <td width="160"><strong>AI &amp; Agents</strong></td>
+    <td width="150"><img src="https://img.shields.io/badge/AI_%26_AGENTS-2d6e35?style=flat-square" alt="AI and Agents" /></td>
     <td>
       <a href="https://www.anthropic.com/claude"><img src="https://img.shields.io/badge/Claude-19191d?style=flat-square&logo=anthropic&logoColor=4e9e57" alt="Claude" /></a>
       <a href="https://ollama.com/"><img src="https://img.shields.io/badge/Ollama-19191d?style=flat-square&logo=ollama&logoColor=4e9e57" alt="Ollama" /></a>
@@ -60,7 +67,7 @@
     </td>
   </tr>
   <tr>
-    <td><strong>Languages</strong></td>
+    <td><img src="https://img.shields.io/badge/LANGUAGES-2d6e35?style=flat-square" alt="Languages" /></td>
     <td>
       <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-19191d?style=flat-square&logo=python&logoColor=4e9e57" alt="Python" /></a>
       <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-19191d?style=flat-square&logo=go&logoColor=4e9e57" alt="Go" /></a>
@@ -73,7 +80,7 @@
     </td>
   </tr>
   <tr>
-    <td><strong>Backend &amp; Web3</strong></td>
+    <td><img src="https://img.shields.io/badge/BACKEND_%26_WEB3-2d6e35?style=flat-square" alt="Backend and Web3" /></td>
     <td>
       <a href="https://duckdb.org/"><img src="https://img.shields.io/badge/DuckDB-19191d?style=flat-square&logo=duckdb&logoColor=4e9e57" alt="DuckDB" /></a>
       <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-19191d?style=flat-square&logo=postgresql&logoColor=4e9e57" alt="PostgreSQL" /></a>
@@ -85,7 +92,7 @@
     </td>
   </tr>
   <tr>
-    <td><strong>Infra &amp; QA</strong></td>
+    <td><img src="https://img.shields.io/badge/INFRA_%26_QA-2d6e35?style=flat-square" alt="Infra and QA" /></td>
     <td>
       <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-19191d?style=flat-square&logo=docker&logoColor=4e9e57" alt="Docker" /></a>
       <a href="https://opentelemetry.io/"><img src="https://img.shields.io/badge/OpenTelemetry-19191d?style=flat-square&logo=opentelemetry&logoColor=4e9e57" alt="OpenTelemetry" /></a>

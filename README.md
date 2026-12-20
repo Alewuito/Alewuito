@@ -20,43 +20,36 @@
   <a href="https://suitoport.is-a.dev/llms.txt"><img src="https://img.shields.io/badge/AI-llms.txt-2d6e35?style=for-the-badge&labelColor=19191d" alt="llms.txt" /></a>
 </p>
 
-<br />
+> [!TIP]
+> **Currently building:** [**Codazo**](https://github.com/Alewuito/codazo) (`private`) — on-device MediaPipe Pose rehab PWA validated with physiotherapists (`148` automated tests, Cloudflare Workers) — while digging deeper into agentic workflows, MCP &amp; LLM evals.<br />
+> **Availability:** Open for **Summer 2027 internships** · Málaga or relocating.
 
-### ▲ Highlights
+### ▲ Track record
 
 <table width="100%">
   <tr>
-    <td width="150"><img src="https://img.shields.io/badge/HACKATHONS-2d6e35?style=flat-square" alt="Hackathons" /></td>
-    <td>
-      <a href="https://github.com/proof-of-aid/team-08"><img src="https://img.shields.io/badge/Top_25_%2F_140-Proof_of_Aid-19191d?style=flat-square&labelColor=2d6e35" alt="Top 25/140 Proof of Aid" /></a>
-      <a href="https://github.com/arrozet/cursor-semaphore"><img src="https://img.shields.io/badge/4th_%2F_17-Cursor_Build_Night-19191d?style=flat-square&labelColor=2d6e35" alt="4th/17 Cursor Build Night" /></a>
-      <a href="https://github.com/Alewuito/gsec-soc-platform"><img src="https://img.shields.io/badge/Google_GSEC-GSEC_Sentinel-19191d?style=flat-square&labelColor=2d6e35" alt="Google GSEC Sentinel" /></a>
-    </td>
+    <td width="185"><strong>Blockchain for Good</strong></td>
+    <td><strong>Top 25 / 140</strong> &nbsp;·&nbsp; <a href="https://github.com/proof-of-aid/team-08">Proof of Aid</a> — Protocol v3 on Base Sepolia (<code>Solidity</code>, <code>EIP-712</code>, <code>Merkle Trees</code>)</td>
   </tr>
   <tr>
-    <td><img src="https://img.shields.io/badge/CERTIFICATIONS-2d6e35?style=flat-square" alt="Certifications" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/AWS-Prompt_Engineering-19191d?style=flat-square&labelColor=2d6e35" alt="AWS Prompt Engineering" />
-      <img src="https://img.shields.io/badge/Google-AI_Professional-19191d?style=flat-square&labelColor=2d6e35" alt="Google AI Professional" />
-      <img src="https://img.shields.io/badge/UMA-Blockchain_Technology-19191d?style=flat-square&labelColor=2d6e35" alt="UMA Blockchain Technology" />
-    </td>
+    <td><strong>Cursor Build Night</strong></td>
+    <td><strong>4th / 17 teams</strong> &nbsp;·&nbsp; <a href="https://github.com/arrozet/cursor-semaphore">Traffic Lights Arena</a> — parallel AI coding agents &amp; <code>41</code> stress scenarios</td>
   </tr>
   <tr>
-    <td><img src="https://img.shields.io/badge/AVAILABILITY-2d6e35?style=flat-square" alt="Availability" /></td>
-    <td>
-      <img src="https://img.shields.io/badge/Summer_2027-Open_for_Internships-19191d?style=flat-square&labelColor=2d6e35" alt="Summer 2027 Open for Internships" />
-      <img src="https://img.shields.io/badge/Location-Málaga_%2F_Relocating-19191d?style=flat-square&labelColor=2d6e35" alt="Málaga or Relocating" />
-    </td>
+    <td><strong>Google GSEC · UMA</strong></td>
+    <td><a href="https://github.com/Alewuito/gsec-soc-platform">GSEC Sentinel</a> — Zero-day SOC console (<code>Go Fiber</code>, <code>DuckDB</code> indexing <code>1.68M</code> events in RAM)</td>
+  </tr>
+  <tr>
+    <td><strong>Certifications</strong></td>
+    <td>Prompt Engineering (<strong>AWS</strong>) &nbsp;·&nbsp; Google AI Professional (<strong>Coursera</strong>) &nbsp;·&nbsp; Blockchain Technology (<strong>UMA</strong>)</td>
   </tr>
 </table>
 
-<br />
-
-### ▲ Stack
+### ▲ Backpack
 
 <table width="100%">
   <tr>
-    <td width="150"><img src="https://img.shields.io/badge/AI_%26_AGENTS-2d6e35?style=flat-square" alt="AI and Agents" /></td>
+    <td width="185"><strong>AI &amp; Agents</strong></td>
     <td>
       <a href="https://www.anthropic.com/claude"><img src="https://img.shields.io/badge/Claude-19191d?style=flat-square&logo=anthropic&logoColor=4e9e57" alt="Claude" /></a>
       <a href="https://ollama.com/"><img src="https://img.shields.io/badge/Ollama-19191d?style=flat-square&logo=ollama&logoColor=4e9e57" alt="Ollama" /></a>
@@ -67,7 +60,7 @@
     </td>
   </tr>
   <tr>
-    <td><img src="https://img.shields.io/badge/LANGUAGES-2d6e35?style=flat-square" alt="Languages" /></td>
+    <td><strong>Languages</strong></td>
     <td>
       <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-19191d?style=flat-square&logo=python&logoColor=4e9e57" alt="Python" /></a>
       <a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-19191d?style=flat-square&logo=go&logoColor=4e9e57" alt="Go" /></a>
@@ -80,7 +73,7 @@
     </td>
   </tr>
   <tr>
-    <td><img src="https://img.shields.io/badge/BACKEND_%26_WEB3-2d6e35?style=flat-square" alt="Backend and Web3" /></td>
+    <td><strong>Systems &amp; Web3</strong></td>
     <td>
       <a href="https://duckdb.org/"><img src="https://img.shields.io/badge/DuckDB-19191d?style=flat-square&logo=duckdb&logoColor=4e9e57" alt="DuckDB" /></a>
       <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-19191d?style=flat-square&logo=postgresql&logoColor=4e9e57" alt="PostgreSQL" /></a>
@@ -92,7 +85,7 @@
     </td>
   </tr>
   <tr>
-    <td><img src="https://img.shields.io/badge/INFRA_%26_QA-2d6e35?style=flat-square" alt="Infra and QA" /></td>
+    <td><strong>Infra &amp; QA</strong></td>
     <td>
       <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-19191d?style=flat-square&logo=docker&logoColor=4e9e57" alt="Docker" /></a>
       <a href="https://opentelemetry.io/"><img src="https://img.shields.io/badge/OpenTelemetry-19191d?style=flat-square&logo=opentelemetry&logoColor=4e9e57" alt="OpenTelemetry" /></a>

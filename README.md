@@ -1,75 +1,85 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Suito: a mountain at night with a dashed trail climbing to a flag on the summit" />
+  <img src="assets/header.svg" width="100%" alt="Suito: alpine night peak with a green dashed trail climbing to the summit" />
 </p>
 
-<h1 align="center">I'm Alejandro.</h1>
-
-<p align="center"><b>Depending on who you ask, I'm <i>Suito</i>.</b></p>
+```console
+suito:~$ whoami
+Alejandro Jiménez González (Suito) · Software Engineering @ UMA · Málaga, Spain
+focus:  AI & Agents | Blockchain | Cybersecurity
+motto:  Gravity is my only bug.
+web:    https://suitoport.is-a.dev   (interactive ascent · hidden CLI/CTF · llms.txt)
+```
 
 <p align="center">
-  Software Engineering @ UMA<br />
-  <i>Gravity is my only bug.</i>
+  <a href="https://suitoport.is-a.dev"><img src="https://img.shields.io/badge/Climb_the_Portfolio-2d6e35?style=for-the-badge&logoColor=ecece8" alt="Climb the Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sui-to/"><img src="https://img.shields.io/badge/LinkedIn-19191d?style=for-the-badge&logo=linkedin&logoColor=ecece8" alt="LinkedIn" /></a>
+  <a href="mailto:alesuitto@gmail.com"><img src="https://img.shields.io/badge/Contact-19191d?style=for-the-badge&logo=gmail&logoColor=ecece8" alt="Contact" /></a>
+  <a href="https://suitoport.is-a.dev/llms.txt"><img src="https://img.shields.io/badge/llms.txt-19191d?style=for-the-badge&logoColor=4e9e57" alt="llms.txt" /></a>
 </p>
 
 <p align="center">
-  <b>AI</b> &nbsp;·&nbsp; <b>Blockchain</b> &nbsp;·&nbsp; <b>Cybersecurity</b>
-</p>
-
-<p align="center">
-  <a href="https://suitoport.is-a.dev"><b>Climb the full portfolio</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sui-to/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=alesuitto@gmail.com">alesuitto@gmail.com</a>
+  <img src="assets/pillars.svg" width="100%" alt="Three focus fronts: AI and Agents, Blockchain, Cybersecurity" />
 </p>
 
 ---
 
-## ▲ The route so far
+## ▲ Selected builds
 
-<img src="assets/route.svg" width="100%" alt="Elevation profile: Traffic Lights Arena at base camp, SuitoFocus, AI FinOps Mercedes, GSEC Sentinel, IoBuilders Bond Platform, and Codazo at the summit" />
+<img src="assets/route.svg" width="100%" alt="Elevation profile from Base Camp to Summit (3,479 m)" />
 
-| Camp | Altitude | Project | Field notes |
-| :-- | --: | :-- | :-- |
-| **Summit** | 3,479 m | [**Codazo**](https://github.com/Alewuito/codazo) `private · coming soon` | Elbow-rehab app with a drill sergeant who will not let you skip a rep. 56 exercises, 780+ voice clips, zero excuses. |
-| Camp IV | 2,900 m | [IoBuilders Digital Bond Platform](https://github.com/JavierStark/Project-CantonDaml-IoBuilders-UMA) | Tokenized bonds settling across three Canton nodes, in Go and Daml. Finance, but make it distributed. |
-| Camp III | 2,350 m | [GSEC Sentinel](https://github.com/Alewuito/gsec-soc-platform) `private` | Hackathon SOC platform for zero-day incidents. Go, DuckDB and 1.6 million log events before breakfast. |
-| Camp II | 1,850 m | [AI FinOps Mercedes](https://github.com/agomesc1503/AI-FinOps-Mercedes) | Asks where the cloud money went, then uses AI to find out. |
-| Camp I | 1,400 m | [SuitoFocus](https://github.com/Alewuito/SuitoFocus) | Productivity app in ~14,000 lines of vanilla JavaScript. No frameworks were harmed. |
-| Base camp | 900 m | [Traffic Lights Arena](https://github.com/arrozet/cursor-semaphore) | 4th of 17 at Cursor Build Night: AI agents tuning traffic lights in 105 minutes. Málaga traffic remains unconvinced. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Alewuito/codazo">Codazo</a></strong> &nbsp;<code>3,479 m · Summit</code> &nbsp;<code>private</code><br />
+      <sub>On-device AI Computer Vision Rehab PWA</sub><br /><br />
+      Clinical elbow-rehab PWA validated with physiotherapists: <b>MediaPipe Pose 100% on-device</b> (zero cloud uploads), 56 exercises, 780+ voice clips, Cloudflare Workers push and <b>148 automated tests</b>.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/JavierStark/Project-CantonDaml-IoBuilders-UMA">IoBuilders Digital Bond Platform</a></strong> &nbsp;<code>2,900 m</code><br />
+      <sub>Enterprise DvP Settlement · Go · Canton · Daml</sub><br /><br />
+      3-node Dockerized Canton network and <b>Daml CIP-056</b> smart contracts wired to a concurrent Go gRPC backend, full <b>OpenTelemetry/Grafana</b> stack and Playwright E2E QA (<b>99.9%</b>).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/Alewuito/gsec-soc-platform">GSEC Sentinel</a></strong> &nbsp;<code>2,350 m · Google GSEC</code><br />
+      <sub>Zero-Day SOC Platform · Go · DuckDB · React</sub><br /><br />
+      Tactical SOC response console built for III Malackathon: embedded <b>DuckDB OLAP</b> inside Go Fiber indexing <b>1.68M events in RAM</b>, 3D threat globe, 4-gate playbook and <b>15/15</b> Go tests.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/proof-of-aid/team-08">Proof of Aid</a></strong> &nbsp;<code>Top 25 / 140 · 30h Sprint</code><br />
+      <sub>Blockchain for Good · Solidity · EIP-712 · Merkle</sub><br /><br />
+      Protocol v3 contracts on Base Sepolia with automated ETH escrow, <b>gasless EIP-712</b> confirmations and <b>Merkle Trees</b> verifying conflict-zone deliveries without exposing GPS coordinates.
+    </td>
+  </tr>
+</table>
 
-## ▲ What's in the backpack
+<details>
+  <summary><b>More climbs, hackathons &amp; certifications</b></summary>
+  <br />
 
-**Languages**<br />
-<a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-1b1815?style=flat-square&logo=python&logoColor=f0e8d6" alt="Python" /></a>
-<a href="https://go.dev/"><img src="https://img.shields.io/badge/Go-1b1815?style=flat-square&logo=go&logoColor=f0e8d6" alt="Go" /></a>
-<a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-1b1815?style=flat-square&logo=typescript&logoColor=f0e8d6" alt="TypeScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-1b1815?style=flat-square&logo=javascript&logoColor=f0e8d6" alt="JavaScript" /></a>
-<a href="https://dev.java/"><img src="https://img.shields.io/badge/Java-1b1815?style=flat-square&logo=openjdk&logoColor=f0e8d6" alt="Java" /></a>
-<a href="https://isocpp.org/"><img src="https://img.shields.io/badge/C%2FC%2B%2B-1b1815?style=flat-square&logo=cplusplus&logoColor=f0e8d6" alt="C/C++" /></a>
-<a href="https://en.wikipedia.org/wiki/SQL"><img src="https://img.shields.io/badge/SQL-1b1815?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZjBlOGQ2JyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc%2BPGVsbGlwc2UgY3g9JzEyJyBjeT0nNScgcng9JzgnIHJ5PSczJy8%2BPHBhdGggZD0nTTQgNXYxNGMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zVjVNNCAxMmMwIDEuNyAzLjYgMyA4IDNzOC0xLjMgOC0zJy8%2BPC9zdmc%2B" alt="SQL" /></a>
-<a href="https://soliditylang.org/"><img src="https://img.shields.io/badge/Solidity-1b1815?style=flat-square&logo=solidity&logoColor=f0e8d6" alt="Solidity" /></a>
+| Item | Highlights | Stack |
+| :-- | :-- | :-- |
+| [**AI FinOps Mercedes**](https://github.com/agomesc1503/AI-FinOps-Mercedes) | 4-stage cloud cost ingestion pipeline + AI anomaly detection &amp; executive savings dashboard | Python · Pandas · React · TypeScript · Docker |
+| [**Traffic Lights Arena**](https://github.com/arrozet/cursor-semaphore) | **4th / 17** at Cursor Build Night (105 min): parallel AI coding agents + 41 anti-overfitting stress scenarios | Python · NumPy · AI Agents |
+| [**SuitoFocus**](https://github.com/Alewuito/SuitoFocus) | Framework-free deep-work, finance &amp; WHO/BEDCA nutrition web app (~14,450 LOC, 22 ES6+ modules) | Vanilla JS · HTML5 · Web Audio · Chart.js |
+| **Certifications** | Prompt Engineering (**AWS**) · Google AI Professional (**Coursera**) · Blockchain Technology (**UMA**) | LLMs · Prompting · DLT · Security |
 
-**Backend, data &amp; chains**<br />
-<a href="https://spring.io/projects/spring-boot"><img src="https://img.shields.io/badge/Spring%20Boot-1b1815?style=flat-square&logo=springboot&logoColor=f0e8d6" alt="Spring Boot" /></a>
-<a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-1b1815?style=flat-square&logo=nodedotjs&logoColor=f0e8d6" alt="Node.js" /></a>
-<a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-1b1815?style=flat-square&logo=postgresql&logoColor=f0e8d6" alt="PostgreSQL" /></a>
-<a href="https://pandas.pydata.org/"><img src="https://img.shields.io/badge/Pandas-1b1815?style=flat-square&logo=pandas&logoColor=f0e8d6" alt="Pandas" /></a>
-<a href="https://www.canton.network/"><img src="https://img.shields.io/badge/Canton-1b1815?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZjBlOGQ2JyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc%2BPGNpcmNsZSBjeD0nMTInIGN5PSc1JyByPScyLjUnLz48Y2lyY2xlIGN4PSc1JyBjeT0nMTgnIHI9JzIuNScvPjxjaXJjbGUgY3g9JzE5JyBjeT0nMTgnIHI9JzIuNScvPjxwYXRoIGQ9J00xMC44IDcuMiA2LjIgMTUuOE0xMy4yIDcuMmw0LjYgOC42TTcuNSAxOGg5Jy8%2BPC9zdmc%2B" alt="Canton" /></a>
-<a href="https://www.digitalasset.com/developers"><img src="https://img.shields.io/badge/Daml-1b1815?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZjBlOGQ2JyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc%2BPHBhdGggZD0nTTYgM2g5bDQgNHYxNEg2eicvPjxwYXRoIGQ9J00xNSAzdjRoNE05IDEyaDdNOSAxNmg3Jy8%2BPC9zdmc%2B" alt="Daml" /></a>
-<a href="https://react.dev/"><img src="https://img.shields.io/badge/React-1b1815?style=flat-square&logo=react&logoColor=f0e8d6" alt="React" /></a>
+</details>
 
-**Ropes &amp; carabiners**<br />
-<a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-1b1815?style=flat-square&logo=docker&logoColor=f0e8d6" alt="Docker" /></a>
-<a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-1b1815?style=flat-square&logo=githubactions&logoColor=f0e8d6" alt="GitHub Actions" /></a>
-<a href="https://workers.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare%20Workers-1b1815?style=flat-square&logo=cloudflareworkers&logoColor=f0e8d6" alt="Cloudflare Workers" /></a>
-<a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-1b1815?style=flat-square&logo=linux&logoColor=f0e8d6" alt="Linux" /></a>
-<a href="https://prometheus.io/"><img src="https://img.shields.io/badge/Prometheus-1b1815?style=flat-square&logo=prometheus&logoColor=f0e8d6" alt="Prometheus" /></a>
-<a href="https://grafana.com/"><img src="https://img.shields.io/badge/Grafana-1b1815?style=flat-square&logo=grafana&logoColor=f0e8d6" alt="Grafana" /></a>
-<a href="https://playwright.dev/"><img src="https://img.shields.io/badge/Playwright-1b1815?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjZjBlOGQ2JyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc%2BPGNpcmNsZSBjeD0nMTInIGN5PScxMicgcj0nOScvPjxwYXRoIGQ9J20xMCA4LjUgNiAzLjUtNiAzLjV6JyBmaWxsPScjZjBlOGQ2Jy8%2BPC9zdmc%2B" alt="Playwright" /></a>
+---
+
+## ▲ Backpack
+
+| Area | Stack |
+| :--- | :--- |
+| **AI &amp; Agents** | <img src="https://img.shields.io/badge/Claude-19191d?style=flat-square&logo=anthropic&logoColor=ecece8" alt="Claude" /> <img src="https://img.shields.io/badge/Ollama-19191d?style=flat-square&logo=ollama&logoColor=ecece8" alt="Ollama" /> <img src="https://img.shields.io/badge/Cursor-19191d?style=flat-square&logo=cursor&logoColor=ecece8" alt="Cursor" /> <img src="https://img.shields.io/badge/MediaPipe_Pose-19191d?style=flat-square&logo=google&logoColor=ecece8" alt="MediaPipe Pose" /> <img src="https://img.shields.io/badge/DeepSeek-19191d?style=flat-square&logoColor=ecece8" alt="DeepSeek" /> |
+| **Languages** | <img src="https://img.shields.io/badge/Python-19191d?style=flat-square&logo=python&logoColor=ecece8" alt="Python" /> <img src="https://img.shields.io/badge/Go-19191d?style=flat-square&logo=go&logoColor=ecece8" alt="Go" /> <img src="https://img.shields.io/badge/Solidity-19191d?style=flat-square&logo=solidity&logoColor=ecece8" alt="Solidity" /> <img src="https://img.shields.io/badge/TypeScript-19191d?style=flat-square&logo=typescript&logoColor=ecece8" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-19191d?style=flat-square&logo=javascript&logoColor=ecece8" alt="JavaScript" /> <img src="https://img.shields.io/badge/SQL-19191d?style=flat-square&logoColor=ecece8" alt="SQL" /> <img src="https://img.shields.io/badge/Java-19191d?style=flat-square&logo=openjdk&logoColor=ecece8" alt="Java" /> <img src="https://img.shields.io/badge/C%2FC%2B%2B-19191d?style=flat-square&logo=cplusplus&logoColor=ecece8" alt="C/C++" /> |
+| **Data &amp; Systems** | <img src="https://img.shields.io/badge/DuckDB-19191d?style=flat-square&logo=duckdb&logoColor=ecece8" alt="DuckDB" /> <img src="https://img.shields.io/badge/PostgreSQL-19191d?style=flat-square&logo=postgresql&logoColor=ecece8" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/FastAPI-19191d?style=flat-square&logo=fastapi&logoColor=ecece8" alt="FastAPI" /> <img src="https://img.shields.io/badge/Pandas-19191d?style=flat-square&logo=pandas&logoColor=ecece8" alt="Pandas" /> <img src="https://img.shields.io/badge/Canton-19191d?style=flat-square&logoColor=ecece8" alt="Canton" /> <img src="https://img.shields.io/badge/Daml-19191d?style=flat-square&logoColor=ecece8" alt="Daml" /> <img src="https://img.shields.io/badge/React-19191d?style=flat-square&logo=react&logoColor=ecece8" alt="React" /> <img src="https://img.shields.io/badge/Node.js-19191d?style=flat-square&logo=nodedotjs&logoColor=ecece8" alt="Node.js" /> |
+| **Infra &amp; QA** | <img src="https://img.shields.io/badge/Docker-19191d?style=flat-square&logo=docker&logoColor=ecece8" alt="Docker" /> <img src="https://img.shields.io/badge/OpenTelemetry-19191d?style=flat-square&logo=opentelemetry&logoColor=ecece8" alt="OpenTelemetry" /> <img src="https://img.shields.io/badge/Prometheus-19191d?style=flat-square&logo=prometheus&logoColor=ecece8" alt="Prometheus" /> <img src="https://img.shields.io/badge/Grafana-19191d?style=flat-square&logo=grafana&logoColor=ecece8" alt="Grafana" /> <img src="https://img.shields.io/badge/Playwright-19191d?style=flat-square&logoColor=ecece8" alt="Playwright" /> <img src="https://img.shields.io/badge/Cloudflare_Workers-19191d?style=flat-square&logo=cloudflareworkers&logoColor=ecece8" alt="Cloudflare Workers" /> <img src="https://img.shields.io/badge/GitHub_Actions-19191d?style=flat-square&logo=githubactions&logoColor=ecece8" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Linux-19191d?style=flat-square&logo=linux&logoColor=ecece8" alt="Linux" /> |
 
 ---
 
 <p align="center">
-  <sub>Summit altitude borrowed from Mulhacén (3,479 m), the highest peak in mainland Spain.</sub>
+  <sub>Interactive climb, hidden terminal &amp; 5 secret badges at <a href="https://suitoport.is-a.dev">suitoport.is-a.dev</a>.</sub>
 </p>

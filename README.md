@@ -14,21 +14,23 @@
 </p>
 
 <p align="center">
-  <a href="https://suitoport.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-suitoport.is--a.dev-2d6e35?style=for-the-badge&labelColor=19191d" alt="Portfolio suitoport.is-a.dev" /></a>
+  <a href="https://suitoport.is-a.dev"><img src="https://img.shields.io/badge/suitoport.is--a.dev-2d6e35?style=for-the-badge" alt="suitoport.is-a.dev" /></a>
   <a href="https://www.linkedin.com/in/sui-to/"><img src="https://img.shields.io/badge/LinkedIn-19191d?style=for-the-badge&logo=linkedin&logoColor=4e9e57" alt="LinkedIn" /></a>
   <a href="mailto:alesuitto@gmail.com"><img src="https://img.shields.io/badge/Email-19191d?style=for-the-badge&logo=gmail&logoColor=4e9e57" alt="Email" /></a>
-  <a href="https://suitoport.is-a.dev/llms.txt"><img src="https://img.shields.io/badge/AI-llms.txt-2d6e35?style=for-the-badge&labelColor=19191d" alt="llms.txt" /></a>
+  <a href="https://suitoport.is-a.dev/llms.txt"><img src="https://img.shields.io/badge/llms.txt-19191d?style=for-the-badge" alt="llms.txt" /></a>
 </p>
 
-> [!TIP]
-> **Currently building:** [**Codazo**](https://github.com/Alewuito/codazo) (`private`) — on-device MediaPipe Pose rehab PWA validated with physiotherapists (`148` automated tests, Cloudflare Workers) — while digging deeper into agentic workflows, MCP &amp; LLM evals.<br />
-> **Availability:** Open for **Summer 2027 internships** · Málaga or relocating.
+<br />
 
 ### ▲ Track record
 
 <table width="100%">
   <tr>
-    <td width="185"><strong>Blockchain for Good</strong></td>
+    <td width="185"><strong>Currently</strong></td>
+    <td>Building <a href="https://github.com/Alewuito/codazo"><strong>Codazo</strong></a> (<code>private</code>) — on-device MediaPipe Pose rehab PWA (<code>148</code> tests, Cloudflare Workers)</td>
+  </tr>
+  <tr>
+    <td><strong>Blockchain for Good</strong></td>
     <td><strong>Top 25 / 140</strong> &nbsp;·&nbsp; <a href="https://github.com/proof-of-aid/team-08">Proof of Aid</a> — Protocol v3 on Base Sepolia (<code>Solidity</code>, <code>EIP-712</code>, <code>Merkle Trees</code>)</td>
   </tr>
   <tr>
@@ -43,7 +45,13 @@
     <td><strong>Certifications</strong></td>
     <td>Prompt Engineering (<strong>AWS</strong>) &nbsp;·&nbsp; Google AI Professional (<strong>Coursera</strong>) &nbsp;·&nbsp; Blockchain Technology (<strong>UMA</strong>)</td>
   </tr>
+  <tr>
+    <td><strong>Availability</strong></td>
+    <td>Open for <strong>Summer 2027 internships</strong> &nbsp;·&nbsp; Málaga or relocating</td>
+  </tr>
 </table>
+
+<br />
 
 ### ▲ Backpack
 
